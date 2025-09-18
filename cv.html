@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме - Кафанов Вадим</title>
+</head>
+<body>
+<header>
+    <h1>Кафанов Вадим</h1>
+    <nav>
+        <ul>
+            <li><a href="#skills">Навыки</a></li>
+            <li><a href="#projects">Проекты</a></li>
+            <li><a href="#education">Образование</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+    </nav>
+    <hr>
+</header>
+
+<main>
+    <section id="skills">
+        <h2>Навыки</h2>
+        <div>
+            <ul>
+                <li><strong>Python</strong></li>
+                <li><strong>FastAPI</strong></li>
+                <li><strong>PyTest</strong></li>
+                <li><strong>PostgreSQL</strong></li>
+                <li><strong>SQL</strong></li>
+                <li><strong>Docker</strong></li>
+                <li><strong>Django</strong></li>
+                <li><strong>GitHub Actions</strong></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Личные Проекты</h2>
+
+        <article>
+            <h3>Сайт для первокурсников для проведения Экономической игры</h3>
+            <p><em>Технологии: Python, Django, PostgreSQL</em></p>
+            <p>Экономическая игра это большое университетское мероприятие, посвящённое первокурсникам. Его создали, чтобы ребята познакомились с новым местом учебы.</p>
+            <dl>
+                <dt><strong>Проектирование:</strong></dt>
+                <dd>Создавал ER-диаграммы для бд, определив ключевые сущности (игроки, капитаны, команды), их атрибуты и связи между ними.</dd>
+
+                <dt><strong>Разработка:</strong></dt>
+                <dd>Разработал модели пользователей, админа, команд, банков, также алгоритмы для расчета экономики команд.</dd>
+
+                <dt><strong>Тестирование:</strong></dt>
+                <dd>Написал тесты для проверки авторизации и аутентификации пользователей, создания и управления командами.</dd>
+            </dl>
+        </article>
+
+        <article>
+            <h3>RAG система для документов из университета</h3>
+            <p><em>Технологии: Python, FastAPI, Qdrant, YandexGPT</em></p>
+            <p>Интеллектуальная система поиска и генерации ответов на основе документов, построенная по архитектуре RAG.</p>
+            <ol>
+                <li><strong>Backend:</strong> FastAPI (Python)</li>
+                <li><strong>Векторная БД:</strong> Qdrant для хранения векторных представлений</li>
+                <li><strong>Генерация ответов:</strong> YandexGPT через фреймворк openai</li>
+                <li><strong>Обработка документов:</strong> PyMuPDF для работы с PDF-файлами</li>
+                <li><strong>Векторные эмбеддинги:</strong> Yandex Cloud ML SDK</li>
+                <li><strong>Контейнеризация:</strong> Docker + Docker Compose</li>
+                <li><strong>Frontend:</strong> Vanilla JavaScript, HTML5, CSS3</li>
+            </ol>
+        </article>
+    </section>
+
+    <section id="education">
+        <h2>Образование</h2>
+        <table border="1">
+            <colgroup>
+                <col style="width: 30%">
+                <col style="width: 40%">
+                <col style="width: 30%">
+            </colgroup>
+            <thead>
+            <tr>
+                <th>Период</th>
+                <th>Учебное заведение</th>
+                <th>Специальность</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>09/2023 - настоящее время</td>
+                <td><strong>РЭУ им. Г. В. Плеханова</strong>, Москва</td>
+                <td>Математическое обеспечение и администрирование информационных систем</td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+</main>
+
+<footer id="contact">
+    <hr>
+    <h2>Контакты</h2>
+    <div>
+        <ul>
+            <li><a href="https://github.com/expens1veee" target="_blank">GitHub</a></li>
+            <li><a href="https://leetcode.com/u/expens1ve/" target="_blank">LeetCode</a></li>
+        </ul>
+    </div>
+</footer>
+</body>
+</html>
